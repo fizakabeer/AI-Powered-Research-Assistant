@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+*.env
+
+# Jupyter/Colab
+.ipynb_checkpoints
+*.ipynb_save
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Cache / logs
+*.log
+*.cache
+*.pytest_cache/
